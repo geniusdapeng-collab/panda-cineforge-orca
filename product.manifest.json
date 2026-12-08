@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "workloom.product/v1",
+  "productId": "panda-cineforge-orca",
+  "role": "industry",
+  "displayName": "熊猫电商 ORCA",
+  "packageName": "panda-ecom-orca",
+  "repository": "geniusdapeng-collab/panda-cineforge-orca",
+  "defaultBundle": "ecommerce",
+  "demoWorkspaceSlug": "panda-group",
+  "demoMemberNo": "MEM-001",
+  "release": {
+    "appId": "com.geniusdapeng.pandacineforge.orca",
+    "channel": "stable",
+    "artifactPrefix": "Panda-Cineforge-ORCA",
+    "website": "apps/site"
+  },
+  "desktop": {
+    "portOffset": 703
+  },
+  "clients": {
+    "bPc": {
+      "enabled": true,
+      "entry": "apps/web"
+    },
+    "bMobile": {
+      "enabled": true,
+      "entry": "apps/webb"
+    },
+    "cMobile": {
+      "enabled": true,
+      "entry": "apps/webc"
+    }
+  }
+}

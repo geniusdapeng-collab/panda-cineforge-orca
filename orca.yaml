@@ -1,0 +1,8 @@
+scripts:
+  setup: |
+    pnpm install --frozen-lockfile
+setupAgentStartupPolicy: wait-for-setup
+defaultTabs:
+  - title: Implementation
+  - title: Ecommerce verification
+    command: git status --short
